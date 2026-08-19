@@ -34,3 +34,6 @@ mvnw
 
 # IntelliJ
 out/
+
+# SpecStory files
+.specstory
