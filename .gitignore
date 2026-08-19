@@ -11,6 +11,16 @@
 # Maven wrapper
 .mvn/
 
+# Maven wrapper script
+mvnw
+
+# Compiled classes
+**/target/
+**/*.class
+
+# IDE/workspace
+.vscode/
+
 # Eclipse
 .classpath
 .project
