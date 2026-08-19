@@ -1,0 +1,26 @@
+# Maven
+/target/
+
+# IDEA
+.idea/
+*.iml
+
+# Mac
+.DS_Store
+
+# Maven wrapper
+.mvn/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Logs
+*.log
+
+# Temporary
+*.tmp
+
+# IntelliJ
+out/
