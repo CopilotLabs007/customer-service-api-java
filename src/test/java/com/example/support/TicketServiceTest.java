@@ -31,6 +31,4 @@ class TicketServiceTest {
 
         assertEquals(created.getId(), fetched.getId());
     }
-
-    // TODO: no coverage yet for getAllTickets, unknown ids, or invalid input.
 }

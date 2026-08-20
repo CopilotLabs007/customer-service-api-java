@@ -1,15 +1,27 @@
 package com.example.support;
 
+import io.swagger.v3.oas.annotations.media.Schema;
+
 /**
  * Represents a customer support ticket.
  * Note: no validation constraints are applied to the fields yet.
  */
+@Schema(description = "Customer support ticket. Request fields are optional because the API currently performs no bean validation.")
 public class Ticket {
 
+    @Schema(description = "Server-generated ticket identifier.", example = "1", accessMode = Schema.AccessMode.READ_ONLY)
     private Long id;
+
+    @Schema(description = "Name of the customer who submitted the ticket.", example = "Jane Doe 2026", nullable = true)
     private String customerName;
+
+    @Schema(description = "Short summary of the issue.", example = "Cannot log in", nullable = true)
     private String subject;
+
+    @Schema(description = "Detailed description of the issue.", example = "The customer receives an invalid password message with valid credentials.", nullable = true)
     private String description;
+
+    @Schema(description = "Ticket status. The create endpoint overwrites this value with OPEN.", example = "OPEN", accessMode = Schema.AccessMode.READ_ONLY)
     private String status;
 
     public Ticket() {
