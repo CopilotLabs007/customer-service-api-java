@@ -4,11 +4,11 @@ A minimal Spring Boot REST API for managing customer support tickets.
 
 ## Tech stack
 
-- Java 11
-- Spring Boot 2.5.6
+- Java 21
+- Spring Boot 3.5.6
 - Spring Web MVC via `spring-boot-starter-web`
 - Apache Maven
-- OpenAPI 3 and Swagger UI via `springdoc-openapi-ui` 1.6.15
+- OpenAPI 3 and Swagger UI via `springdoc-openapi-starter-webmvc-ui` 2.8.13
 - JUnit 5 and Spring Boot Test
 - In-memory ticket storage using `ConcurrentHashMap`
 - Spring Boot Maven plugin for executable JAR packaging
@@ -46,4 +46,3 @@ This project is intentionally simple and has a few known gaps:
 - No request validation (e.g. blank customer names/subjects are accepted)
 - Weak error handling (unknown ticket ids don't return a proper 404)
 - Limited test coverage (only a couple of happy-path unit tests)
-- Outdated Spring Boot dependency (2.5.6)
