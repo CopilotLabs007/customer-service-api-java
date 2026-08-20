@@ -1,0 +1,65 @@
+{
+  "tasks": [
+    {
+      "id": "001-upgrade-java-version",
+      "type": "upgrade",
+      "description": "Upgrade Java Version",
+      "requirements": "Upgrade the application from Java 11 to the latest LTS Java version to take advantage of the newest language features, performance improvements, security enhancements, and extended support timelines. Update the java.version property in pom.xml (line 22) and ensure the build and unit tests pass.",
+      "environmentConfiguration": null,
+      "kbId": "java-version-upgrade",
+      "skills": [
+        {
+          "name": "java-version-upgrade",
+          "location": "builtin"
+        }
+      ],
+      "successCriteria": {
+        "passBuild": "true",
+        "passUnitTests": "true"
+      }
+    },
+    {
+      "id": "002-upgrade-spring-framework-version",
+      "type": "upgrade",
+      "description": "Upgrade Spring Framework Version",
+      "requirements": "Upgrade the Spring Framework version, which has reached the end of OSS support (pom.xml line 28), to a currently supported release. Address any breaking changes introduced by the new Spring Framework version and ensure the build and unit tests pass.",
+      "environmentConfiguration": null,
+      "kbId": "spring-framework-upgrade",
+      "skills": [
+        {
+          "name": "spring-framework-upgrade",
+          "location": "builtin"
+        }
+      ],
+      "successCriteria": {
+        "passBuild": "true",
+        "passUnitTests": "true"
+      }
+    },
+    {
+      "id": "003-upgrade-spring-boot-version",
+      "type": "upgrade",
+      "description": "Upgrade Spring Boot Version",
+      "requirements": "Upgrade the Spring Boot version, which has reached the end of OSS support (currently 2.5.6, pom.xml lines 28 and 39), to a currently supported Spring Boot 3.x release. Update the spring-boot-starter-parent version, migrate any deprecated or removed APIs, update dependent starters (including springdoc-openapi), and ensure the build and unit tests pass.",
+      "environmentConfiguration": null,
+      "kbId": "spring-boot-upgrade",
+      "skills": [
+        {
+          "name": "spring-boot-upgrade",
+          "location": "builtin"
+        }
+      ],
+      "successCriteria": {
+        "passBuild": "true",
+        "passUnitTests": "true"
+      }
+    }
+  ],
+  "metadata": {
+    "language": "java",
+    "planName": "Customer Support API Java Modernization",
+    "projectName": "customer-support-api",
+    "createdAt": "2026-08-20T16:33:27.000Z",
+    "version": "1.0"
+  }
+}
